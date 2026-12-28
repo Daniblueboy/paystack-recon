@@ -2,8 +2,8 @@
 
 ## Report a problem
 
-Please do not open a public issue. On GitHub, open the **Security** tab and choose **Report a
-vulnerability**. Only the maintainer can see it.
+Please do not open a public issue. On GitHub, open the **Security and quality** tab and choose
+**Report a vulnerability**. Only the maintainer can see it.
 
 Use invented data to show the problem. Never include a real key, statement or customer detail.
 
