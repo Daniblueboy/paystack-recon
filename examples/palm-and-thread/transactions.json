@@ -1,0 +1,101 @@
+[
+  {
+    "id": "4100000001",
+    "reference": "PT-1001",
+    "status": "success",
+    "amount": 2500000,
+    "fees": 47500,
+    "currency": "NGN",
+    "paid_at": "2026-12-14T11:20:00.000Z"
+  },
+  {
+    "id": "4100000002",
+    "reference": "PT-1002",
+    "status": "success",
+    "amount": 800000,
+    "fees": 22000,
+    "currency": "NGN",
+    "paid_at": "2026-12-14T11:20:00.000Z"
+  },
+  {
+    "id": "4100000003",
+    "reference": "PT-1003",
+    "status": "success",
+    "amount": 4200000,
+    "fees": 73000,
+    "currency": "NGN",
+    "paid_at": "2026-12-15T11:20:00.000Z"
+  },
+  {
+    "id": "4100000004",
+    "reference": "PT-1004",
+    "status": "success",
+    "amount": 1200000,
+    "fees": 28000,
+    "currency": "NGN",
+    "paid_at": "2026-12-15T11:20:00.000Z"
+  },
+  {
+    "id": "4100000005",
+    "reference": "PT-1005",
+    "status": "success",
+    "amount": 6000000,
+    "fees": 100000,
+    "currency": "NGN",
+    "paid_at": "2026-12-16T11:20:00.000Z"
+  },
+  {
+    "id": "4100000006",
+    "reference": "PT-1006",
+    "status": "success",
+    "amount": 1800000,
+    "fees": 37000,
+    "currency": "NGN",
+    "paid_at": "2026-12-17T11:20:00.000Z"
+  },
+  {
+    "id": "4100000007",
+    "reference": "PT-1007",
+    "status": "reversed",
+    "amount": 1100000,
+    "fees": 26500,
+    "currency": "NGN",
+    "paid_at": "2026-12-15T11:20:00.000Z"
+  },
+  {
+    "id": "4100000008",
+    "reference": "PT-1008",
+    "status": "abandoned",
+    "amount": 700000,
+    "fees": 0,
+    "currency": "NGN",
+    "paid_at": null
+  },
+  {
+    "id": "4100000010",
+    "reference": "PT-1010",
+    "status": "success",
+    "amount": 3000000,
+    "fees": 55000,
+    "currency": "NGN",
+    "paid_at": "2026-12-21T11:20:00.000Z"
+  },
+  {
+    "id": "4100000011",
+    "reference": "PT-1011",
+    "status": "success",
+    "amount": 900000,
+    "fees": 23500,
+    "currency": "NGN",
+    "paid_at": "2026-12-22T11:20:00.000Z"
+  },
+  {
+    "id": "4100000012",
+    "reference": "CHAT-553",
+    "status": "success",
+    "amount": 600000,
+    "fees": 19000,
+    "currency": "NGN",
+    "paid_at": "2026-12-21T11:20:00.000Z"
+  }
+]

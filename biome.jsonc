@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "files": { "includes": ["**", "!**/*.md", "!examples/palm-and-thread"] },
+  "formatter": { "indentStyle": "space", "lineWidth": 100, "lineEnding": "lf" },
+  "javascript": { "formatter": { "quoteStyle": "single" } },
+  "linter": {
+    "rules": {
+      "preset": "recommended",
+      // TypeScript already treats every lookup as possibly missing. A "!" marks a lookup that
+      // earlier code guarantees.
+      "style": { "noNonNullAssertion": "off" },
+      // row['field'] marks a field of unchecked data, where row.field would look checked.
+      "complexity": { "useLiteralKeys": "off" }
+    }
+  }
+}

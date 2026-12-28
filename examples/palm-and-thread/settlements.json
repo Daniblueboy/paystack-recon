@@ -1,0 +1,76 @@
+[
+  {
+    "id": "88001",
+    "status": "success",
+    "currency": "NGN",
+    "total_processed": 3300000,
+    "total_fees": 69500,
+    "total_amount": 3230500,
+    "effective_amount": 3230500,
+    "deductions": null,
+    "settlement_date": "2026-12-15T00:00:00.000Z",
+    "transactionIds": [
+      "4100000001",
+      "4100000002"
+    ]
+  },
+  {
+    "id": "88002",
+    "status": "success",
+    "currency": "NGN",
+    "total_processed": 6500000,
+    "total_fees": 127500,
+    "total_amount": 6372500,
+    "effective_amount": 6372500,
+    "deductions": null,
+    "settlement_date": "2026-12-16T00:00:00.000Z",
+    "transactionIds": [
+      "4100000003",
+      "4100000004",
+      "4100000007"
+    ]
+  },
+  {
+    "id": "88003",
+    "status": "success",
+    "currency": "NGN",
+    "total_processed": 6000000,
+    "total_fees": 100000,
+    "total_amount": 5900000,
+    "effective_amount": 5900000,
+    "deductions": null,
+    "settlement_date": "2026-12-17T00:00:00.000Z",
+    "transactionIds": [
+      "4100000005"
+    ]
+  },
+  {
+    "id": "88004",
+    "status": "success",
+    "currency": "NGN",
+    "total_processed": 1800000,
+    "total_fees": 37000,
+    "total_amount": 1763000,
+    "effective_amount": 663000,
+    "deductions": 1100000,
+    "settlement_date": "2026-12-18T00:00:00.000Z",
+    "transactionIds": [
+      "4100000006"
+    ]
+  },
+  {
+    "id": "88005",
+    "status": "success",
+    "currency": "NGN",
+    "total_processed": 3600000,
+    "total_fees": 74000,
+    "total_amount": 3526000,
+    "effective_amount": 3526000,
+    "deductions": null,
+    "settlement_date": "2026-12-22T00:00:00.000Z",
+    "transactionIds": [
+      "4100000010",
+      "4100000012"
+    ]
+  }
+]

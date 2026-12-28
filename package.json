@@ -1,0 +1,58 @@
+{
+  "name": "paystack-recon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Traces every order through Paystack to your bank account, and shows where it stopped if it did not arrive.",
+  "license": "MIT",
+  "author": "Daniel Obasuyi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daniblueboy/paystack-recon.git"
+  },
+  "keywords": [
+    "paystack",
+    "reconciliation",
+    "settlement",
+    "payments",
+    "nigeria",
+    "naira"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./fetch": {
+      "types": "./dist/fetch.d.ts",
+      "default": "./dist/fetch.js"
+    }
+  },
+  "bin": {
+    "paystack-recon": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "lint": "biome ci",
+    "format": "biome check --write",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.core.json",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "prebuild": "node -e \"fs.rmSync('dist', { recursive: true, force: true })\"",
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "check:package": "node scripts/check-package.mjs",
+    "sample": "npm run -s build && node dist/cli.js --config examples/palm-and-thread/settings.json --orders examples/palm-and-thread/orders.csv --transactions examples/palm-and-thread/transactions.json --settlements examples/palm-and-thread/settlements.json --bank examples/palm-and-thread/bank.csv --as-of 2026-12-23"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}

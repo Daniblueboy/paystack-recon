@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tgz
+.env
+.env.*
+*.log
+
+# Real exports and keys belong here, and are never committed.
+/private/

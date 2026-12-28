@@ -1,0 +1,29 @@
+{
+  "orders": {
+    "columns": {
+      "reference": "Order No",
+      "amount": "Total",
+      "paidAt": "Paid On"
+    },
+    "dateFormat": "DD/MM/YYYY",
+    "currency": "NGN"
+  },
+  "bank": {
+    "columns": {
+      "date": "Value Date",
+      "amount": "Credit",
+      "narration": "Description"
+    },
+    "dateFormat": "DD/MM/YYYY",
+    "currency": "NGN"
+  },
+  "options": {
+    "paystackNarration": "PAYSTACK",
+    "ordersFrom": "2026-12-14",
+    "ordersTo": "2026-12-23",
+    "holidays": [
+      "2026-12-25",
+      "2026-12-28"
+    ]
+  }
+}

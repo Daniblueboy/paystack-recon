@@ -1,0 +1,10 @@
+{
+  // The core must stay free of files, network and environment access,
+  // so it is also checked without Node or browser types.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": []
+  },
+  "include": [],
+  "files": ["src/index.ts"]
+}
